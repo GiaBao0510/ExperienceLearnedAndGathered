@@ -20,7 +20,6 @@ Redis là kho dữ liệu dạng key-value lưu trên RAM, thường được đ
 
 ### Những điều cần lưu ý khi dùng Redis làm cache
 
-Phần này là bổ sung, vì bản gốc chỉ nêu lợi ích mà chưa nêu các vấn đề phải xử lý khi vận hành.
 
 | Vấn đề | Mô tả | Hướng xử lý thường dùng |
 | :--- | :--- | :--- |
