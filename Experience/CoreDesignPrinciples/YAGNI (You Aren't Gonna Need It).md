@@ -145,8 +145,6 @@ CREATE TABLE posts (
 
 #### Phạm vi áp dụng và những hiểu lầm thường gặp
 
-> **Ghi chú bổ sung:** Phần này được thêm mới vì bản gốc thiếu thông tin về giới hạn của YAGNI, trong khi đây là kiến thức người đọc cần để tránh áp dụng sai.
-
 - **YAGNI không có nghĩa là bỏ qua thiết kế hoặc chất lượng mã.** YAGNI loại bỏ tính năng và cấu trúc theo suy đoán, không loại bỏ những thực hành giúp mã dễ thay đổi như kiểm thử tự động, đặt tên rõ ràng, tách module hợp lý và refactor liên tục. Chính các thực hành này khiến việc "để sau" trở nên rẻ.
 - **YAGNI không áp dụng cho các yêu cầu đã rõ.** Nếu yêu cầu phi chức năng (bảo mật, tuân thủ pháp lý, hiệu năng, khả năng chịu tải) đã được xác định, việc đáp ứng chúng là một phần của yêu cầu hiện tại.
 - **Cẩn trọng với những quyết định đắt đỏ nếu thay đổi sau này.** Ví dụ: hợp đồng API công khai đã có người dùng bên ngoài, định dạng dữ liệu không thể bổ sung ngược, hoặc lựa chọn công nghệ lõi. Với các trường hợp này nên cân nhắc kỹ trước, thay vì áp dụng YAGNI một cách máy móc.
